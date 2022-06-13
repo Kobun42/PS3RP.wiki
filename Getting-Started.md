@@ -1,3 +1,5 @@
+**Note**: This tutorial already assumes you have node.js installed. If you don't, do that first.
+
 How to use this tool:
 1. Sign in to [the Playstation website](www.playstation.com).
 2. In the same browser, go to [this page](https://ca.account.sony.com/api/v1/ssocookie) to obtain your npsso. _**Be sure NOT to share this with ANYONE.**_
