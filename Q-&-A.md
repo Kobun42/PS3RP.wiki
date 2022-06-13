@@ -21,3 +21,7 @@ A: ... Yes, but DON'T, and I mean DON'T sign in to PSN using Homebrew.
 **Q: Will it show what I'm doing in game?**
 
 A: No. It will only show what game you're playing and what system it's on.
+
+**Q: Would this work with the new Playstation Store, Playstation Home, or other "system" titles?**
+
+A: Most system titles will pop up as long as they'd pop up on your friends list as a "Playing ____" status.
