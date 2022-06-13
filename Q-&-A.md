@@ -25,3 +25,7 @@ A: Most system titles will pop up as long as they'd pop up on your friends list 
 **Q: Can I fork this and make some edits?**
 
 A: Yes, as long as you give credit.
+
+**Q: Can I view the status of another account with this?**
+
+A: Unless you don't own the account yourself, you won't be able to see what they're doing. It'll only tell you if they're online or not. This is something regarding PSN itself and I couldn't do anything about it if I wanted to.
