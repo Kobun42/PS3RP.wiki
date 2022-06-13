@@ -1,4 +1,4 @@
-**Q: Doesn't Discord already have support for PSN?**
+**Q: Doesn't Discord already have rich presence support for PSN?**
 
 A: Yes, but only for PS4/PS5. This app intends to allow users to show activity on PSN as far back as the PSP, though primarily focused on the PS3.
 
