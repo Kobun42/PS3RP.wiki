@@ -21,3 +21,7 @@ A: No. It will only show what game you're playing and what system it's on.
 **Q: Would this work with the new Playstation Store, Playstation Home, or other "system" titles?**
 
 A: Most system titles will pop up as long as they'd pop up on your friends list as a "Playing ____" status.
+
+**Q: Can I fork this and make some edits?**
+
+A: Yes, as long as you give credit.
