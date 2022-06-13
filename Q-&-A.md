@@ -14,10 +14,6 @@ A: No to that as well unfortunately.
 
 A: I do not have a TG16 game on my account to test this with, so anyone who DOES and has tested this with one, do let me know.
 
-**Q: Will this show my Homebrew?**
-
-A: ... Yes, but DON'T, and I mean DON'T sign in to PSN using Homebrew.
-
 **Q: Will it show what I'm doing in game?**
 
 A: No. It will only show what game you're playing and what system it's on.
