@@ -33,3 +33,7 @@ A: Unless you don't own the account yourself, you won't be able to see what they
 **Q: Why doesn't my status automatically update?**
 
 A: I've set the update to 1 minute for a multitude of reasons but it really boils down to not wanting to accidentally overload/DDoS the PSN servers. I figured a minute was a good waiting period, though there may be a bit of inaccuracy in certain cases. Either way, I DO NOT recommend editing the update timer to anything under at least 30 seconds.
+
+**Q: Can I use this with a PS2 and Ratchet: Deadlocked/other PS2 online compatible game?**
+
+A: No. This project requires use of the PS3-onward PSN. It might be possible for someone who works with PS2 online servers to add support to something similar in their server backend, but don't quote me on that. Either way, I doubt this app would update to make use of anything like that if it did happen.
