@@ -24,7 +24,7 @@ A: Most system titles will pop up as long as they'd pop up on your friends list 
 
 **Q: Can I fork this and make some edits?**
 
-A: Yes, as long as you give credit.
+A: Yes, as long as you give credit. (And as long as said edits aren't malicious towards the end user or PSN.)
 
 **Q: Can I view the status of another account with this?**
 
