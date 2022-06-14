@@ -32,4 +32,4 @@ A: Unless you don't own the account yourself, you won't be able to see what they
 
 **Q: Why doesn't my status automatically update?**
 
-A: I've set the update to 1 minute for a multitude of reasons but it really boils down to not wanting to accidentally overload/DDoS the PSN servers. I figured a minute was a good waiting period, though there may be a bit of inaccuracy in certain cases. Either way, I recommend AGAINST editing the update timer to anything under at least 30 seconds.
+A: I've set the update to 1 minute for a multitude of reasons but it really boils down to not wanting to accidentally overload/DDoS the PSN servers. I figured a minute was a good waiting period, though there may be a bit of inaccuracy in certain cases. Either way, I DO NOT recommend editing the update timer to anything under at least 30 seconds.
