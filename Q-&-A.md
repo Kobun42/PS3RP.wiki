@@ -37,3 +37,7 @@ A: I've set the update to 1 minute for a multitude of reasons but it really boil
 **Q: Can I use this with a PS2 and Ratchet: Deadlocked/other PS2 online compatible game?**
 
 A: No. This project requires use of the PS3-onward PSN. It might be possible for someone who works with PS2 online servers to add support to something similar in their server backend, but don't quote me on that. Either way, I doubt this app would update to make use of anything like that if it did happen.
+
+**Q: Will this app work on PS4/PS5?**
+
+A: I don't doubt it would, but in all honesty, you should be using the official Discord integration for that instead. Maybe when the PS4 becomes more obsolete, support will be dropped and there'll be a reason to use this on PS4.
