@@ -12,7 +12,7 @@ A: No to that as well unfortunately.
 
 **Q: Then what about Turbografx-16/PC-Engine games?**
 
-A: I do not have a TG16 game on my account to test this with, so anyone who DOES and has tested this with one, do let me know.
+A: According to a tester, it seems to work with TG16 games.
 
 **Q: Will it show what I'm doing in game?**
 
